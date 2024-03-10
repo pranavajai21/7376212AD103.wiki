@@ -22,7 +22,7 @@ After learned how to run hello world program. Now we have learned about how to c
 After the creating the server, We have to check the result by using localhost. And using the same local host we have to send request to postman API
 ![image](https://github.com/pranavajai21/7376212AD103/assets/133030345/0c9c31ac-1587-4b73-9ff8-658811bf69d0)
 
-Now I am pushing the entire code into docker 
+Now I have a build a docker and I have convertd image into container to run the program
 ![image](https://github.com/pranavajai21/7376212AD103/assets/133030345/df1984c6-010a-472c-8ef6-8c4d2f81fc9e)
 
 
