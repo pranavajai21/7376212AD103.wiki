@@ -29,6 +29,7 @@ We have to reduce the size of the docker file, So we have followed the methods:
 ![image](https://github.com/pranavajai21/7376212AD103/assets/133030345/6b77ce47-f819-4541-ba29-1f99ecc1ed78)
 
 Now we have to push the docker images to docker hub by using these comments
+
 1.docker login
 2.docker tag  7376212ad103-multistage ajaipranav1/golang
 3.docker images
