@@ -12,3 +12,6 @@ And created account in docker Hub
 
 Now I have created a simple hello program using go
 ![image](https://github.com/pranavajai21/7376212AD103/assets/133030345/91ca6307-7879-4441-ace4-aac187e12a68)
+
+We have created some folders and run the hello program. And we run the program to display " hi Glady welcome!" 
+![image](https://github.com/pranavajai21/7376212AD103/assets/133030345/7a682d1b-27f2-4980-9740-de610a553021)
