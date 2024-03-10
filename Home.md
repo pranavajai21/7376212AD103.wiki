@@ -16,9 +16,9 @@ Now I have created a simple hello program using go
 We have created some folders and run the hello program. And we run the program to display " hi Glady welcome!" 
 ![image](https://github.com/pranavajai21/7376212AD103/assets/133030345/7a682d1b-27f2-4980-9740-de610a553021)
 
-After learning how to run hello world program. Now we have learned about how to create a server 
+After learned how to run hello world program. Now we have learned about how to create a server
 ![image](https://github.com/pranavajai21/7376212AD103/assets/133030345/3c2043c7-3bb7-4145-881b-2358f62a86c8)
 
-Now we have showed the output in postman using get 
+After the creating the server, We have to check the result by using localhost. And using the same local host we have to send request to postman API
 ![image](https://github.com/pranavajai21/7376212AD103/assets/133030345/0c9c31ac-1587-4b73-9ff8-658811bf69d0)
 
